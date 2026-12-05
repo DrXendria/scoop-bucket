@@ -1,12 +1,12 @@
 {
-    "version": "0.4.1",
+    "version": "0.5.0",
     "description": "100% local, two-layer zero-knowledge offline password manager",
     "homepage": "https://aegis-vault-web.onrender.com",
     "license": "GPL-3.0-only",
     "architecture": {
         "64bit": {
-  "url": "https://github.com/DrXendria/Aegis/releases/download/v0.4.1/Aegis_0.4.1_x64-setup.exe#/dl.7z",
-  "hash": "7e627aff73950079adc13419a021100f00bf617660b7dcbcc71721f2567e72d2"
+  "url": "https://github.com/DrXendria/Aegis/releases/download/v0.5.0/Aegis_0.5.0_x64-setup.exe#/dl.7z",
+  "hash": "0fba8b6312c8421b39c12dd772be3f011b4b447542d07c9abd6180bf6d6a60df"
         }
     },
     "bin": "aegis.exe",
